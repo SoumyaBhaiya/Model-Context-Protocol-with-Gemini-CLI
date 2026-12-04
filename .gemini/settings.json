@@ -1,0 +1,8 @@
+{
+    "mcpServers":{
+        "test":{
+            "command": "/Users/soumyabhaiya/Developer/MCP_Practice/venv/bin/python",
+            "args": ["/Users/soumyabhaiya/Developer/MCP_Practice/NotesBot.py"]
+        }
+    }
+}
