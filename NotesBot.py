@@ -123,7 +123,7 @@ def all_notes_resource() -> str:
         for title, content, updated_at in rows 
     )
 
-@mcp.resource
+@mcp.resource("notes://{title}")
 def single_note_resource(title: str) -> str:
     """Expose a single note by URI, such as notes://mcp-ideas. """
     return _fetch_note(title)
