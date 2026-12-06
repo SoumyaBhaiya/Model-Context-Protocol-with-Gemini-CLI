@@ -1,8 +1,23 @@
 {
-    "mcpServers":{
-        "test":{
-            "command": "/Users/soumyabhaiya/Developer/MCP_Practice/venv/bin/python",
-            "args": ["/Users/soumyabhaiya/Developer/MCP_Practice/NotesBot.py"]
-        }
+  "mcpServers": {
+    "test": {
+      "command": "/Users/soumyabhaiya/Developer/MCP_Practice/venv/bin/python",
+      "args": [
+        "/Users/soumyabhaiya/Developer/MCP_Practice/NotesBot.py"
+      ]
+    },
+    "excel_data": {
+      "command": "/Users/soumyabhaiya/Developer/MCP_Practice/venv/bin/python",
+      "args": [
+        "/Users/soumyabhaiya/Developer/MCP_Practice/excel_server.py"
+      ]
+    },
+    "anaytics_gateway": {
+      "url": "http://127.0.0.1:8000/mcp",
+      "type": "http",
+      "headers": {
+        "Authorization": "Bearer i-am-sexy"
+      }
     }
+  }
 }
